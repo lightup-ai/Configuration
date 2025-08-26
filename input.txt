@@ -1,0 +1,22 @@
+テスト１
+テスト２
+テスト?
+
+
+No.1
+xxxxx
+yyyyy
+◯ OK:遵守
+
+No.2
+abcd
+efgh
+× NG:未遵守
+
+一些其他内容
+不会被提取
+
+< No.370 : itom_user_kibt >
+jfjfj
+hhhhh
+× NG:未遵守
